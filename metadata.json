@@ -1,0 +1,8 @@
+{
+  "name": "RED DIGITALS",
+  "description": "Building Digital Experiences That Move Brands Forward. Creative digital studio specializing in graphic design, web creation, digital marketing, AI content, and workflow automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
